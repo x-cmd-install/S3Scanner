@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,190 · **Forks**: 418 · **Open issues**: 149 · **Contributors**: 8
+- **Stars**: 3,190 · **Forks**: 419 · **Open issues**: 149 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 94 · **Open PRs**: 5 · **Closed issues**: 113 · **Open issues**: 36 · **Commits**: 485
+- **Releases**: 14 · **Merged PRs**: 94 · **Open PRs**: 6 · **Closed issues**: 113 · **Open issues**: 36 · **Commits**: 485
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-15 | 0 | 2 | 5 | 0 | 2 | 2 |
-| 360d | 2025-12-17 | 0 | 2 | 5 | 1 | 2 | 2 |
-| last720d | 2024-12-22 | 0 | 12 | 5 | 1 | 6 | 12 |
+| 30d | 2026-11-13 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-14 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-06-16 | 0 | 2 | 6 | 0 | 2 | 2 |
+| 360d | 2025-12-18 | 0 | 2 | 6 | 1 | 2 | 2 |
+| last720d | 2024-12-23 | 0 | 12 | 6 | 1 | 6 | 12 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for S3Scanner lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:31:56Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:13:27Z._
